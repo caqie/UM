@@ -1,0 +1,5 @@
+{
+  "name": "UangMakan - PDF Attendance Processor",
+  "description": "A sophisticated HR tool to parse Indonesian attendance PDFs into meal allowance (Uang Makan) data using Gemini AI, with Excel export functionality.",
+  "requestFramePermissions": []
+}
