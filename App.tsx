@@ -267,7 +267,8 @@ const App: React.FC = () => {
   const handleFileUpload = async (event: React.ChangeEvent<HTMLInputElement>) => {
     const files = event.target.files;
     if (!files || files.length === 0) return;
-    const uniqueFiles = Array.from(files).filter(f => !history.some(h => h.name === f.name));
+    const fileArray = Array.from(files) as File[];
+    const uniqueFiles = fileArray.filter(f => !history.some(h => h.name === f.name));
     if (uniqueFiles.length === 0) { alert("File sudah ada."); return; }
 
     setStatus({ isProcessing: true, progress: 0, message: 'Memulai...' });
